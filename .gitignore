@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# VSCode
+.vscode/
+
+# Logs (keep image assets)
+multi_agent_debate/logs/*.log
+# keep png/svg diagrams
+!multi_agent_debate/logs/debate_dag.png
+!multi_agent_debate/logs/debate_dag.svg
+
+# OS files
+.DS_Store
+Thumbs.db
