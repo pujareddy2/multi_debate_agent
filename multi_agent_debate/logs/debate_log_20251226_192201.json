@@ -1,0 +1,10 @@
+{"timestamp": "2025-12-26 19:22:03", "event": "TOPIC_INPUT", "data": {"topic": "water"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 1, "agent": "Agent A", "text": "Agent A argument for round 1"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 2, "agent": "Agent B", "text": "Agent B argument for round 2"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 3, "agent": "Agent A", "text": "Agent A argument for round 3"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 4, "agent": "Agent B", "text": "Agent B argument for round 4"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 5, "agent": "Agent A", "text": "Agent A argument for round 5"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 6, "agent": "Agent B", "text": "Agent B argument for round 6"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 7, "agent": "Agent A", "text": "Agent A argument for round 7"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "ROUND_OUTPUT", "data": {"round": 8, "agent": "Agent B", "text": "Agent B argument for round 8"}}
+{"timestamp": "2025-12-26 19:22:03", "event": "JUDGE_VERDICT", "data": {"summary": "Agent A spoke in round 1 | Agent B spoke in round 2 | Agent A spoke in round 3 | Agent B spoke in round 4 | Agent A spoke in round 5 | Agent B spoke in round 6 | Agent A spoke in round 7 | Agent B spoke in round 8", "winner": "Agent B", "reason": "Agent B emphasized innovation and flexibility."}}

@@ -1,0 +1,17 @@
+{"timestamp": "2025-12-26T19:45:06.357999", "round": 1, "agent": "Agent A", "text": "Agent A argument for round 1"}
+{"timestamp": "2025-12-26T19:45:06.370051", "round": 1, "agent": "Agent A", "text": "Agent A argument for round 1"}
+{"timestamp": "2025-12-26T19:45:06.372317", "round": 2, "agent": "Agent B", "text": "Agent B argument for round 2"}
+{"timestamp": "2025-12-26T19:45:06.374725", "round": 3, "agent": "Agent A", "text": "Agent A argument for round 3"}
+{"timestamp": "2025-12-26T19:45:06.376963", "round": 4, "agent": "Agent B", "text": "Agent B argument for round 4"}
+{"timestamp": "2025-12-26T19:45:06.379060", "round": 5, "agent": "Agent A", "text": "Agent A argument for round 5"}
+{"timestamp": "2025-12-26T19:45:06.380966", "round": 6, "agent": "Agent B", "text": "Agent B argument for round 6"}
+{"timestamp": "2025-12-26T19:45:06.382391", "round": 7, "agent": "Agent A", "text": "Agent A argument for round 7"}
+{"timestamp": "2025-12-26T19:45:06.384917", "round": 8, "agent": "Agent B", "text": "Agent B argument for round 8"}
+{"timestamp": "2025-12-26T19:49:33.576095", "round": 1, "agent": "Agent A", "text": "Agent A argument for round 1"}
+{"timestamp": "2025-12-26T19:49:33.578132", "round": 2, "agent": "Agent B", "text": "Agent B argument for round 2"}
+{"timestamp": "2025-12-26T19:49:33.580136", "round": 3, "agent": "Agent A", "text": "Agent A argument for round 3"}
+{"timestamp": "2025-12-26T19:49:33.581788", "round": 4, "agent": "Agent B", "text": "Agent B argument for round 4"}
+{"timestamp": "2025-12-26T19:49:33.583153", "round": 5, "agent": "Agent A", "text": "Agent A argument for round 5"}
+{"timestamp": "2025-12-26T19:49:33.584703", "round": 6, "agent": "Agent B", "text": "Agent B argument for round 6"}
+{"timestamp": "2025-12-26T19:49:33.587017", "round": 7, "agent": "Agent A", "text": "Agent A argument for round 7"}
+{"timestamp": "2025-12-26T19:49:33.588812", "round": 8, "agent": "Agent B", "text": "Agent B argument for round 8"}
